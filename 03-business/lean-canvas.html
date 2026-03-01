@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AppToVideo — Lean Canvas</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: #0a0a0a;
+    color: #e5e5e5;
+    padding: 24px;
+    min-height: 100vh;
+  }
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid #f97316;
+  }
+
+  .header h1 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: -0.5px;
+  }
+
+  .header h1 span { color: #f97316; }
+
+  .header .tagline {
+    font-size: 13px;
+    color: #737373;
+    font-weight: 500;
+  }
+
+  .canvas {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    gap: 2px;
+    background: #262626;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #333;
+  }
+
+  .cell {
+    background: #171717;
+    padding: 14px 16px;
+    min-height: 160px;
+  }
+
+  .cell h3 {
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #f97316;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #262626;
+  }
+
+  .cell p, .cell li {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #d4d4d4;
+  }
+
+  .cell ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .cell li {
+    padding: 3px 0;
+    padding-left: 14px;
+    position: relative;
+  }
+
+  .cell li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: #f97316;
+    font-size: 11px;
+  }
+
+  .cell .highlight {
+    color: #fff;
+    font-weight: 600;
+  }
+
+  .cell .stat {
+    display: inline-block;
+    background: #f97316;
+    color: #000;
+    font-weight: 700;
+    font-size: 11px;
+    padding: 2px 6px;
+    border-radius: 3px;
+    margin: 2px 0;
+  }
+
+  /* Grid layout */
+  .problem { grid-column: 1; grid-row: 1 / 3; }
+  .solution { grid-column: 2; grid-row: 1; }
+  .metrics { grid-column: 2; grid-row: 2; }
+  .uvp { grid-column: 3; grid-row: 1 / 3; }
+  .advantage { grid-column: 4; grid-row: 1; }
+  .channels { grid-column: 4; grid-row: 2; }
+  .segments { grid-column: 5; grid-row: 1 / 3; }
+  .costs { grid-column: 1 / 3; grid-row: 3; }
+  .revenue { grid-column: 3 / 6; grid-row: 3; }
+
+  .meta-section {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2px;
+    background: #262626;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #333;
+  }
+
+  .meta-cell {
+    background: #171717;
+    padding: 14px 16px;
+  }
+
+  .meta-cell h3 {
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #f97316;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #262626;
+  }
+
+  .meta-cell p, .meta-cell li {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #d4d4d4;
+  }
+
+  .meta-cell .highlight {
+    color: #fff;
+    font-weight: 600;
+  }
+
+  .one-liner {
+    margin-top: 20px;
+    background: #171717;
+    border: 1px solid #f97316;
+    border-radius: 12px;
+    padding: 16px 20px;
+    text-align: center;
+  }
+
+  .one-liner p {
+    font-size: 15px;
+    font-weight: 600;
+    color: #fff;
+    line-height: 1.6;
+  }
+
+  .one-liner p span { color: #f97316; }
+
+  .footer {
+    margin-top: 16px;
+    text-align: center;
+    font-size: 11px;
+    color: #525252;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>App<span>To</span>Video — Lean Canvas</h1>
+  <div class="tagline">February 2026 &nbsp;|&nbsp; Pre-launch &nbsp;|&nbsp; One page, whole picture</div>
+</div>
+
+<div class="canvas">
+
+  <div class="cell problem">
+    <h3>Problem</h3>
+    <ul>
+      <li><span class="highlight">30,000+ founders/year</span> apply to YC. The 60-sec video is the most feared part.</li>
+      <li>Founders record 40 takes and still hate the result</li>
+      <li>Non-native speakers freeze. Solo founders have no feedback. Technical founders can't present.</li>
+      <li>Many <span class="highlight">skip the video entirely</span>, tanking their chances</li>
+      <li>Zero purpose-built tools exist. The category is empty.</li>
+    </ul>
+  </div>
+
+  <div class="cell solution">
+    <h3>Solution</h3>
+    <ul>
+      <li>Paste YC answers → AI generates a 60-sec script</li>
+      <li>Record yourself (webcam/phone) with teleprompter</li>
+      <li>AI scores <span class="highlight">clarity, not polish</span> — coaches specific fixes</li>
+      <li>5 coached takes in 30 min → replaces 40 blind takes over 3 days</li>
+      <li>Auto-edit: cut dead air, remove filler words, burn captions, export MP4</li>
+    </ul>
+  </div>
+
+  <div class="cell metrics">
+    <h3>Key Metrics</h3>
+    <ul>
+      <li>Videos coached</li>
+      <li>GitHub stars</li>
+      <li>Paid conversions (free → $29 → $99 → $299)</li>
+      <li>Clarity score improvement (take 1 vs take 5)</li>
+      <li>% who would have skipped video without tool</li>
+    </ul>
+  </div>
+
+  <div class="cell uvp">
+    <h3>Unique Value Prop</h3>
+    <p style="font-size: 14px; font-weight: 600; color: #fff; margin-bottom: 10px;">
+      "Practice your YC video until a stranger gets it in 10 seconds."
+    </p>
+    <ul>
+      <li><span class="highlight">Clarity coach</span>, not a video editor</li>
+      <li>Built by founders applying to YC with their own tool</li>
+      <li>Free & open source core</li>
+      <li>AI coaching specific to YC evaluation criteria</li>
+      <li>30 minutes, not 3 days</li>
+    </ul>
+    <p style="margin-top: 10px; font-size: 11px; color: #a3a3a3; font-style: italic;">
+      "You already know what to say. We help you say it."
+    </p>
+  </div>
+
+  <div class="cell advantage">
+    <h3>Unfair Advantage</h3>
+    <ul>
+      <li><span class="stat">META</span> We use our tool to apply to YC. No one can copy that.</li>
+      <li><span class="stat">NETWORK</span> YC W20 alum advisor (Logan, Whatnot, $5B)</li>
+      <li><span class="stat">OSS</span> Open-source community moat — stars compound</li>
+      <li><span class="stat">TIMING</span> Zero competitors. Window open 6-12 months.</li>
+    </ul>
+  </div>
+
+  <div class="cell channels">
+    <h3>Channels</h3>
+    <ul>
+      <li><span class="highlight">GitHub</span> — OSS discovery, stars, trust</li>
+      <li><span class="highlight">Hacker News</span> — Show HN, front page target</li>
+      <li><span class="highlight">Reddit</span> — r/ycombinator, r/startups</li>
+      <li><span class="highlight">Twitter/X</span> — build in public daily</li>
+      <li><span class="highlight">LinkedIn</span> — international founders</li>
+      <li><span class="highlight">Product Hunt</span> — week 4-5 launch</li>
+    </ul>
+  </div>
+
+  <div class="cell segments">
+    <h3>Customer Segments</h3>
+    <ul>
+      <li><span class="highlight">Solo technical founders</span> — can build, can't present</li>
+      <li><span class="highlight">Non-native English speakers</span> — accent anxiety, clarity gap</li>
+      <li><span class="highlight">First-time applicants</span> — no idea what YC wants</li>
+      <li><span class="highlight">Repeat applicants</span> — rejected before, video was weak</li>
+      <li><span class="highlight">Deadline panickers</span> — 11 PM, video field empty</li>
+    </ul>
+    <p style="margin-top: 8px; font-size: 11px; color: #a3a3a3;">
+      Early adopters: technical founders on HN/GitHub who self-host
+    </p>
+  </div>
+
+  <div class="cell costs">
+    <h3>Cost Structure</h3>
+    <ul>
+      <li><span class="highlight">API costs:</span> ~$0.50-2/session (Whisper transcription + LLM scoring/coaching)</li>
+      <li><span class="highlight">Infrastructure:</span> Vercel/hosting, minimal at launch</li>
+      <li><span class="highlight">Development:</span> Ryan (co-founder) — no salary cost at start</li>
+      <li><span class="highlight">Marketing:</span> $0 — all organic. Build in public IS the marketing.</li>
+      <li><span class="highlight">Total burn:</span> ~$200/month in API costs. That's it.</li>
+    </ul>
+  </div>
+
+  <div class="cell revenue">
+    <h3>Revenue Streams</h3>
+    <ul>
+      <li><span class="highlight">Free (OSS):</span> $0 — distribution engine, trust builder, GitHub stars</li>
+      <li><span class="highlight">Starter ($29):</span> Hosted version, full coaching, auto-edit, captions</li>
+      <li><span class="highlight">Pro ($99):</span> Unlimited iterations, app scoring, advanced editing, take tracking</li>
+      <li><span class="highlight">YC Ready ($299):</span> Everything + YC alumni video review + mock interview prep</li>
+      <li><span class="highlight">Enterprise ($500-2K/mo):</span> White-label for accelerators & universities</li>
+    </ul>
+    <p style="margin-top: 8px; font-size: 11px; color: #a3a3a3;">
+      At $29 avg across 30K applicants/yr: $870K ARR from YC alone. At $99 avg: $3M+. Adjacent accelerator market: 10x multiplier.
+    </p>
+  </div>
+
+</div>
+
+<div class="meta-section">
+  <div class="meta-cell">
+    <h3>The Team</h3>
+    <p><span class="highlight">Brendan (Brendo)</span> — Distribution, content, growth. Ex-Disney (Epcot → digital/AI). Build-in-public native.</p>
+    <p style="margin-top: 6px;"><span class="highlight">Ryan (Rhino)</span> — Technical lead. Senior engineer. Next.js, full-stack. Ships fast.</p>
+    <p style="margin-top: 6px;"><span class="highlight">McDee</span> — Advisor. Ex-agency exec. Strategy & infrastructure. Not on the application.</p>
+    <p style="margin-top: 6px;"><span class="highlight">Logan</span> — YC W20 (Whatnot, $5B). Family friend. Application & video reviewer.</p>
+  </div>
+  <div class="meta-cell">
+    <h3>Timeline</h3>
+    <p><span class="highlight">Mar 13:</span> Spring 2026 practice submission</p>
+    <p><span class="highlight">Mar W1-2:</span> MVP sprint — Ryan builds, Brendan posts</p>
+    <p><span class="highlight">Mar W3-4:</span> OSS launch, Show HN, Reddit, first users</p>
+    <p><span class="highlight">Apr W1-2:</span> Product Hunt, first paying customers, Logan review</p>
+    <p><span class="highlight">May:</span> YC S26 application — video made with the tool</p>
+  </div>
+  <div class="meta-cell">
+    <h3>Why Now</h3>
+    <p><span class="highlight">AI coaching crossed the threshold</span> — LLMs + Whisper can now provide specific, actionable video clarity feedback</p>
+    <p style="margin-top: 6px;"><span class="highlight">Zero competitors</span> — the category doesn't exist yet</p>
+    <p style="margin-top: 6px;"><span class="highlight">YC volume at all-time high</span> — 30K+ apps/year, growing</p>
+    <p style="margin-top: 6px;"><span class="highlight">Window: 6-12 months</span> before copycats emerge</p>
+  </div>
+</div>
+
+<div class="one-liner">
+  <p>"We built an AI tool to help founders apply to YC. <span>We're using it to apply to YC.</span>"</p>
+</div>
+
+<div class="footer">
+  AppToVideo — Lean Canvas v1 — February 2026 — Confidential
+</div>
+
+</body>
+</html>
